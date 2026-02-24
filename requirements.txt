@@ -1,0 +1,5 @@
+einops==0.7.0
+numpy==1.26.4
+pandas==2.0.0
+scikit_learn==1.7.2
+torch==2.6.0
