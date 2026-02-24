@@ -36,7 +36,7 @@ def forward(self, x_seq, *args, **kwargs):
 2. Positional embeddings for input and output are obtained as `in_pos_embed` and `out_pos_embed`. 
 3. The addition of `patch_embed` and `in_pos_embed` serves as the input of the encoder, while `out_pos_embed` serves as the input of the decoder. The encoder_decoder here is the standard Transformer from `torch.nn.Transformer`.
 
-We register this backbone as `EncoderDecoder` in the 38-th line of `exp/exp_forecast.py`. Then we can evaluate it with MMPD loss by:
+We register this backbone as `EncoderDecoder` in the 38-th line of `exp/exp_forecast.py`. Then we can evaluate it with MMPD loss by (in the root directory):
 ```
 python main_mmpd.py --backbone EncoderDecoder --loss MMPD --data ETTh1 --in_len 336 --out_len 96 
 ```
@@ -80,7 +80,7 @@ def predict(self, dec_condition, sample_num=1, *args, **kwargs):
 ```
 In the `predict` function, predicted mean is used as the deterministic prediction, and we sample from the Gaussian distribution to get probabilistic samples. Note that this loss does not support multi-mode prediction, so the second return value is set to `None`.
 
-We register this loss as `Gauss` in the 43-th line of `exp/exp_forecast.py`. Then we can evaluate it with the decoder-only Transformer backbone used in the MMPD paper by:
+We register this loss as `Gauss` in the 43-th line of `exp/exp_forecast.py`. Then we can evaluate it with the decoder-only Transformer backbone used in the MMPD paper by (in the root directory):
 ```
 python main_mmpd.py --backbone Decoder --loss Gauss --data ETTh1 --in_len 336 --out_len 96 
 ```

@@ -38,7 +38,7 @@ Observing the multi-mode pattern in diffusion samples, a multi-mode inference al
 # 📊 Experiments
 
 1. Install dependencies with `pip install -r requirements.txt`.
-2. Download datasets from [Google Drive](https://drive.google.com/drive/folders/1FtupLhgAeL9SeG-gNUlUQaEVnSsiazer?usp=drive_link) and place them in the `datasets` folder. Most datasets are widely used benchmarks in time series forecasting, and the new dynamic is the first 500K rows from: [Dynamical System Dataset at Kaagle](https://www.kaggle.com/datasets/patrickfleith/dynamical-system-multivariate-time-series-forecast).
+2. Download datasets from [Google Drive](https://drive.google.com/drive/folders/1FtupLhgAeL9SeG-gNUlUQaEVnSsiazer?usp=drive_link) and place them in the `datasets` folder. Most datasets are widely used benchmarks in time series forecasting, and the new dynamic is the first 500K rows from: [Dynamical System Dataset at Kaggle](https://www.kaggle.com/datasets/patrickfleith/dynamical-system-multivariate-time-series-forecast).
 3. To get results of ETTh1, lookback=96, horizon=96, run
     ```
     python main_mmpd.py --data ETTh1 --in_len 336 --out_len 96
